@@ -22,9 +22,9 @@ Change direction quickly a few times and Pounce gets dizzy, then shakes it off. 
 
 ## Pick a coat
 
-![The four coat colors: Midnight, Marmalade, Cloud and Blueberry](docs/coats.png)
+![Midnight, Marmalade, Cloud, Blueberry and a rainbow cat illustrating custom color selection](docs/coats.png)
 
-Same cat, four disguises. Right-click the tray icon and open **Coat** to pick one or mix your own color.
+Right-click the tray icon and open **Coat** to pick a preset. Want a different shade? Choose **Custom color...** to mix your own. The rainbow cat represents the color picker: Pounce wears one color at a time.
 
 ## Build and run
 
