@@ -1,6 +1,14 @@
 # Cursor Cat (Pounce)
 
+![Marmalade chasing the mouse pointer](docs/pounce.gif)
+
 Pounce is an animated desktop cat for Windows that chases your mouse pointer and reacts to clicks and drags. When Windows shows a busy cursor, Pounce has a loading animation of its own.
+
+## Pick a coat
+
+![Midnight sitting, Marmalade reaching, Cloud napping, and Blueberry looking dizzy](docs/coats.png)
+
+Right-click the tray icon and open **Coat** to switch between these four presets or pick a custom color.
 
 ## Build and run
 
