@@ -1,14 +1,28 @@
 # Pounce · Cursor Cat
 
-![Marmalade misses the cursor, rolls over, and pretends it was all part of the plan](docs/pounce.gif)
+![Pounce following the pointer across an illustrated Windows desktop](docs/pounce.gif)
 
 **You bought a mouse. Pounce thinks it's for the cat.**
 
 Pounce is a little desktop cat for Windows. Move your pointer and the chase is on. Click and a paw swings out. Drag and Pounce hangs on. Even the Windows busy cursor gets a reaction.
 
-## Choose your accomplice
+## A day on your desktop
 
-![Midnight sitting, Marmalade reaching, Cloud napping, and Blueberry looking dizzy](docs/coats.png)
+Move the pointer, then stop. Pounce follows, settles in nearby, and takes a swipe when you click.
+
+![Sitting, walking and swatting](docs/moves0.gif)
+
+Drag the mouse to see Pounce hang on, scroll to start a roll, or watch the little paw prints appear when Windows is busy.
+
+![Dragging, rolling and loading](docs/moves1.gif)
+
+Change direction quickly a few times and Pounce gets dizzy, then shakes it off. Leave the mouse still for about seven seconds and it's nap time.
+
+![Getting dizzy, recovering and sleeping](docs/moves2.gif)
+
+## Pick a coat
+
+![The four coat colors: Midnight, Marmalade, Cloud and Blueberry](docs/coats.png)
 
 Same cat, four disguises. Right-click the tray icon and open **Coat** to pick one or mix your own color.
 
