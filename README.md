@@ -24,7 +24,7 @@ Change direction quickly a few times and Pounce gets dizzy, then shakes it off. 
 
 ![Midnight, Marmalade, Cloud, Blueberry and a rainbow cat illustrating custom color selection](docs/coats-custom.png)
 
-Right-click the tray icon and open **Coat** to pick a preset. Want a different shade? Choose **Custom color...** to mix your own. The rainbow cat represents the color picker: Pounce wears one color at a time.
+Right-click the tray icon and open **Coat** to pick a preset. Want a different shade? Choose **Custom color...** to mix your own.
 
 ## Build and run
 
