@@ -1,14 +1,16 @@
-# Cursor Cat (Pounce)
+# Pounce · Cursor Cat
 
-![Marmalade chasing the mouse pointer](docs/pounce.gif)
+![Marmalade misses the cursor, rolls over, and pretends it was all part of the plan](docs/pounce.gif)
 
-Pounce is an animated desktop cat for Windows that chases your mouse pointer and reacts to clicks and drags. When Windows shows a busy cursor, Pounce has a loading animation of its own.
+**You bought a mouse. Pounce thinks it's for the cat.**
 
-## Pick a coat
+Pounce is a little desktop cat for Windows. Move your pointer and the chase is on. Click and a paw swings out. Drag and Pounce hangs on. Even the Windows busy cursor gets a reaction.
+
+## Choose your accomplice
 
 ![Midnight sitting, Marmalade reaching, Cloud napping, and Blueberry looking dizzy](docs/coats.png)
 
-Right-click the tray icon and open **Coat** to switch between these four presets or pick a custom color.
+Same cat, four disguises. Right-click the tray icon and open **Coat** to pick one or mix your own color.
 
 ## Build and run
 
@@ -20,9 +22,19 @@ build.cmd && PounceJelly.exe
 
 The build embeds the HLSL shader in the executable. Pounce also supports a compatibility mode when 3D rendering is unavailable.
 
-## Controls
+## Tricks to try
+
+| From the tray menu | What happens |
+| --- | --- |
+| **Do a roll** | Pounce curls into a ball and tumbles. |
+| **Try dizzy** | See stars without moving your mouse. |
+| **Try loading** | Make Pounce think Windows is busy for a few seconds. |
+
+<details>
+<summary><strong>How do I get my desk back?</strong></summary>
 
 - Press `Ctrl+Alt+P` or double-click the system tray icon to pause or resume Pounce.
 - Right-click the tray icon to change the coat, face, or size. Pick a preset coat or choose a custom color.
-- Select **Do a roll**, **Try dizzy**, or **Try loading** to preview an animation.
 - Select **Quit Pounce** to close the app.
+
+</details>
